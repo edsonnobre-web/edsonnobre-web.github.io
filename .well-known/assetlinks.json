@@ -1,1 +1,10 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.edsonnobre_web.techreport",
+    "sha256_cert_fingerprints": [
+      "BF:70:CB:0F:E7:FF:5A:4D:E4:7F:1E:F9:9B:04:B3:AC:0B:11:14:28:D3:2A:36:21:33:B1:E5:E5:B4:18:4A:BE"
+    ]
+  }
+}]
